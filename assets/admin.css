@@ -1,0 +1,15 @@
+#sb-box label{display:block;font-weight:600;margin-bottom:4px}
+#sb-box input[type=text],#sb-box input[type=date],#sb-box select,#sb-box textarea{width:100%;max-width:100%}
+.sb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:16px}
+.sb-items{margin-top:8px}.sb-items th{font-weight:600}
+.sb-items td{vertical-align:top}.sb-items td:first-child{width:42%}
+.sb-items .n,.sb-items .d,.sb-items .sb-pick{margin-bottom:4px}
+.sb-items input[type=number]{width:90px}
+.sb-items .amt{padding-top:14px;white-space:nowrap}
+.sb-del{font-size:22px;text-decoration:none;color:#b32d2e}
+.sb-totals{max-width:320px;margin:10px 0 16px auto}
+.sb-totals p{display:flex;justify-content:space-between;align-items:center;margin:6px 0}
+.sb-totals input{width:110px}
+.sb-grand{font-size:16px;border-top:2px solid #1d2327;padding-top:8px}
+.sb-actions .button{margin-right:8px}
+.sb-items select.t{width:90px}
