@@ -62,6 +62,7 @@ A visual overview of Simple Billing.
 | Access controls | WordPress capabilities, nonces, input sanitization, output escaping and invoice access tokens |
 
 ## Installation
+[![Download Plugin](https://img.shields.io/badge/Download-Simple%20Billing-238636?style=for-the-badge&logo=wordpress)](https://github.com/inkorithm53/simple-billing/releases/download/v1.1.0/simple-billing.zip)
 
 1. Download or package the `simple-billing` plugin directory as `simple-billing.zip`.
 2. Open **WordPress Dashboard > Plugins > Add New Plugin > Upload Plugin**.
