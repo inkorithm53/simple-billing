@@ -134,4 +134,11 @@ Simple Billing is independently developed by Sourabh Singh. If the plugin is use
 
 ## License
 
-No license file was included in the reviewed source archive. The repository owner should confirm the applicable license and add a `LICENSE` file before publishing or inviting contributions.
+## License
+
+Simple Billing is licensed under the GNU General
+Public License v2.0 or later (GPL-2.0-or-later).
+
+Copyright (c) 2026 Sourabh Singh.
+
+See the [LICENSE](LICENSE) file for details.
