@@ -10,9 +10,31 @@
 
 **Developed by Sourabh Singh.**
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamskyuvraj)
+
 Simple Billing is a compact WordPress plugin for freelancers, agencies, consultants and small businesses that need to create, manage and share GST invoices without installing WooCommerce or relying on an external billing service.
 
 Create invoices, maintain customer and item records, calculate CGST and SGST, and generate branded PDFs directly from the WordPress administration panel. The packaged plugin is approximately 20 KB and includes a custom PHP PDF writer without bundled third-party libraries.
+
+## Screenshots
+
+A visual overview of Simple Billing.
+
+![Simple Billing screenshot 1](screenshots/Screenshot%202026-12-10%20174619.png)
+
+![Simple Billing screenshot 2](screenshots/Screenshot%202026-12-10%20174654.png)
+
+![Simple Billing screenshot 3](screenshots/Screenshot%202026-12-10%20174728.png)
+
+![Simple Billing screenshot 4](screenshots/Screenshot%202026-12-10%20174752.png)
+
+![Simple Billing screenshot 5](screenshots/Screenshot%202026-12-10%20174814.png)
+
+![Simple Billing screenshot 6](screenshots/Screenshot%202026-12-10%20174832.png)
+
+![Simple Billing screenshot 7](screenshots/Screenshot%202026-12-10%20174851.png)
+
+![Simple Billing screenshot 8](screenshots/Screenshot%202026-12-10%20cc174654.png)
 
 ## Features
 
@@ -71,6 +93,10 @@ simple-billing/
   assets/
     admin.js             Live totals, dynamic rows and media picker
     admin.css            Admin interface styling
+  screenshots/           Project screenshots
+  .github/
+    FUNDING.yml          Funding configuration
+  README.md              Project documentation
 ```
 
 ## Current scope and limitations
@@ -97,6 +123,14 @@ Bug reports, feature suggestions and pull requests are welcome. For bug reports,
 ## Developer
 
 **Sourabh Singh**
+
+## Support the development
+
+Simple Billing is independently developed by Sourabh Singh. If the plugin is useful to you, consider starring the repository, reporting issues, sharing suggestions or supporting its continued development.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamskyuvraj)
+
+[Support on Buy Me a Coffee](https://buymeacoffee.com/iamskyuvraj)
 
 ## License
 
