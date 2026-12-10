@@ -1,9 +1,12 @@
 <?php
 /**
  * Plugin Name: Simple Billing
- * Description: Lightweight GST invoicing (CGST + SGST). Separate invoice numbers for Products and Services, manageable GST rates, PDF download and email.
+ * Plugin URI: https://github.com/inkorithm53/simple-billing
+ * Description: Lightweight GST invoicing with customer management, configurable GST rates, PDF generation and email delivery.
  * Version: 1.1.0
  * Requires PHP: 7.4
+ * Author: Sourabh Singh
+ * Author URI: https://github.com/inkorithm53
  * Text Domain: simple-billing
  */
 
