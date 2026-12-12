@@ -10,7 +10,7 @@
 
 **Developed by Sourabh Singh.**
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamskyuvraj)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/inkorithm53)
 
 Simple Billing is a compact WordPress plugin for freelancers, agencies, consultants and small businesses that need to create, manage and share GST invoices without installing WooCommerce or relying on an external billing service.
 
@@ -129,9 +129,9 @@ Bug reports, feature suggestions and pull requests are welcome. For bug reports,
 
 Simple Billing is independently developed by Sourabh Singh. If the plugin is useful to you, consider starring the repository, reporting issues, sharing suggestions or supporting its continued development.
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamskyuvraj)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/inkorithm53)
 
-[Support on Buy Me a Coffee](https://buymeacoffee.com/iamskyuvraj)
+[Support on Buy Me a Coffee](https://buymeacoffee.com/inkorithm53)
 
 ## License
 
